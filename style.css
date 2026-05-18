@@ -1,0 +1,314 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* logo */
+.logo {
+  width: 75px;
+  height: 75px;
+  
+}
+
+/* Header / Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background:  #c6e6b6;
+    padding: 15px 40px;
+    color:  #1f4d1a;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* navbar */
+.header {
+  width: 95px;
+  height: 95px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+    background: url('./IMG/sampah1.jpg') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 140px 20px;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+}
+
+.hero-text {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.hero p {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+.btn {
+    background: white;
+    color: #333;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn.green {
+    background: #1e4721;
+    color: white;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+/* Pencemaran Lingkungan */
+.content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px 10px;
+    background: #eaf4e1;
+}
+
+.text {
+    flex: 1 1 40%;
+}
+
+.text h2 {
+    color: #1f4d1a;
+    margin-bottom: 10px;
+}
+
+.text p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.images {
+    flex: 1 1 50%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.images img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* Kolaborasi Section */
+.kolaborasi {
+    text-align: center;
+    background: #c6e6b6;
+    padding: 50px 20px;
+}
+
+.kolaborasi h2 {
+    margin-bottom: 30px;
+    color: #1e4721;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.card {
+    background:  #c6e6b6;
+    padding: 20px;
+    border-radius: 15px;
+    width: 220px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+
+body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background:   white;
+        }
+
+.card p {
+    font-size: 16px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+/* materi prod Section */
+.kolaborasi {
+    text-align: center;
+    background: #c6e6b6;
+    padding: 50px 20px;
+}
+
+.kolaborasi h2 {
+    margin-bottom: 30px;
+    color: #1e4721;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.card {
+    background: #eaf4e1;
+    padding: 20px;
+    border-radius: 15px;
+    width: 220px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.card img {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 16px;
+    color: black;
+    margin-bottom: 10px;
+}
+
+/* materi 2 */
+.kolaborasi {
+    text-align: center;
+    background: #c6e6b6;
+    padding: 50px 20px;
+}
+
+.kolaborasi h2 {
+    margin-bottom: 30px;
+    color: #1e4721;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.card {
+    background: #eaf4e1;
+    padding: 20px;
+    border-radius: 15px;
+    width: 220px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.card img {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+/* kotak saran */
+.table {
+  background : #c6e6b6 ;
+  color :#1e4721;
+}
+
+.card p {
+    font-size: 16px;
+    color: black;
+    margin-bottom: 10px;
+}
+
+ 
+/* Footer */
+.footer {
+    background-color: #eaf4e1;
+    color: black;
+    padding: 50px 0 20px;
+    margin-top: 50px;
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-section {
+    width: 30%;
+    min-width: 200px;
+    margin-bottom: 30px;
+}
+
+.footer-section h3 {
+    margin-bottom: 10px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.footer-section p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin: 6px 0;
+}
+
+.footer-section ul li a {
+    color: black;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.footer-section ul li a:hover {
+    text-decoration: underline;
+    
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #ffffff50;
+    font-size: 14px;
+}
